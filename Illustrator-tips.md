@@ -9,3 +9,6 @@ You can also change the `Subdivisions:` option allow snapping the subdivisions o
 ### 3. Quickly test different colours for your artwork.
 Select artwork of which you want to change the colour and go to Go to `Edit > Edit Colours> Recolour Artwork...`
 Here you can quickly play around with different colours to see whatever looks good to you! 
+
+### 4. Select same
+Use the select same option to quickly edit similar parts of your artwork (very useful together with tip #3). This option is found in `Select > Same`
