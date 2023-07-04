@@ -1,5 +1,5 @@
 # Linked Template
-<img src="https://github.com/ISOR3X/library-of-templates/assets/75855460/248acf7f-bcd1-4c73-ab57-5a6af4b0bc28" height="512">
+<img src="https://github.com/ISOR3X/library-of-templates/assets/75855460/248acf7f-bcd1-4c73-ab57-5a6af4b0bc28" height="448">
 <img src="https://github.com/ISOR3X/library-of-templates/assets/75855460/de4ed612-3856-4471-86c8-451d2fbf80cb" height="448">
 
 Linked template consists of 3 main layers
