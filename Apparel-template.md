@@ -1,6 +1,6 @@
 # Apparel Template
 
-![image](https://github.com/ISOR3X/library-of-templates/assets/75855460/5735206f-707c-45eb-8f1c-311ad8a89c87)
+<img src="https://github.com/ISOR3X/library-of-templates/assets/75855460/5735206f-707c-45eb-8f1c-311ad8a89c87" width="640">
 
 The template consists of 3 main layers:
 1. Artwork: For your apparel
